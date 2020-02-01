@@ -1,4 +1,4 @@
-Welcome to the tec-SUN wiki!
+Welcome to the tec-SUN-TRACK wiki!
 
 ## Title
 
